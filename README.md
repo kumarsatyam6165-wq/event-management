@@ -83,6 +83,17 @@ Open `http://localhost:5173` in your browser.
 
 ### Backend on Render
 
+If a Render service was created manually instead of from the Blueprint, set:
+
+- **Root Directory:** `backend`
+- **Build Command:** `npm ci`
+- **Start Command:** `npm start`
+- **Health Check Path:** `/api/health`
+
+Do not use `npm run install`; the correct npm install command is `npm install`
+or `npm ci`. A root-level `package.json` is also included as a fallback for Render
+services that are configured to run at the repository root.
+
 This repository includes a Render Blueprint in `render.yaml`. In Render, create a
 new Blueprint from the repository and provide these environment variables when
 prompted:

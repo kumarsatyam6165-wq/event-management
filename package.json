@@ -1,0 +1,14 @@
+{
+  "name": "campus-pulse",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "install": "npm --prefix backend ci",
+    "start": "npm --prefix backend start",
+    "dev": "npm --prefix backend run dev",
+    "seed": "npm --prefix backend run seed"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
