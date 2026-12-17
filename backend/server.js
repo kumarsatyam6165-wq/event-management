@@ -29,6 +29,15 @@ app.use(
 );
 app.use(express.json());
 
+// API entry point
+app.get('/', (req, res) => {
+  res.json({
+    status: 'ok',
+    message: 'College Event & Registration API',
+    health: '/api/health',
+  });
+});
+
 // Health check route
 app.get('/api/health', (req, res) => {
   res.json({ status: 'ok', message: 'College Event & Registration API is running' });
